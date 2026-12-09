@@ -153,6 +153,8 @@ Real companies using x402 in production with proven scale and transaction volume
 
 - [GoldBean API](https://goldbean-api.xyz) — 146+ AI endpoints including Baidu OCR, Translation, TTS, LLM Chat with x402 micropayments on Base. From ### Production Success Metrics.01/call for premium AI. MCP server at [mcpize.com/mcp/goldbean](https://mcpize.com/mcp/goldbean). ([GitHub](https://github.com/wuzenghai616-lang/goldbean))
 
+- **[OLEG Agent Verification & Developer Utilities](https://x402.fored.id)** - 226 live deterministic security, DNS/TLS, HTTP headers, OpenAPI, Solidity, Docker, DeFi, and supply-chain verification APIs on Base mainnet via x402 v2 ($0.001–$0.10 USDC/call). Free sample endpoints, Streamable HTTP MCP (`/mcp`), A2A v0.3.0 (`/a2a`), and instant web audit UI at [fored.id/audit](https://fored.id/audit). ([Discovery](https://x402.fored.id/.well-known/x402) | [OpenAPI](https://x402.fored.id/openapi.json) | [MCP](https://x402.fored.id/mcp) | [Agent Card](https://x402.fored.id/.well-known/agent-card.json) | [llms.txt](https://x402.fored.id/llms.txt))
+
 ### Production Success Metrics
 
 **Key Performance Indicators:**
